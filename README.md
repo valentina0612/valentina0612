@@ -2,7 +2,7 @@
 
 💡 &nbsp;I like to learn and try new things.\
 🎓 &nbsp;Software Engineering student in Universidad San Buenaventura.\
-🌱 &nbsp;I am interested in web development and Machine Learning. Right now, I'm doing a cybersecurity course.\
+🌱 &nbsp;I am interested in web development and Machine Learning.\
 ✍️ &nbsp;English and Spanish.
 
 
