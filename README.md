@@ -5,10 +5,10 @@
 💡 &nbsp;I like to learn and try new things.\
 🎓 &nbsp;B.Sc. in Systems Engineering.\
 🌱 &nbsp;I am interested in web development, Data Analytics and Machine Learning.\
-🔭 &nbsp;Currently learning: [Database Design and Administration at Parquesoft.]\
+🔭 &nbsp;Currently learning: Database Design and Administration at Parquesoft.\
 🤝 &nbsp;Open to collaborating on projects related to web development and data.\
 ✍️ &nbsp;English and Spanish.\
-📫 &nbsp;Reach me at: [valentinabecag@gmail.com]
+📫 &nbsp;Reach me at: valentinabecag@gmail.com
 
 <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 
@@ -47,6 +47,18 @@
 ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)&nbsp;
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)&nbsp;
 ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)&nbsp;
+
+### 🏅 &nbsp;Certifications
+
+| Certification | Issuer | Date | Credential |
+|---|---|---|---|
+| EF SET English Certificate (79/100, C2 Proficient) | EF SET | Nov 2026 | [View](https://cert.efset.org/en/woWrew) |
+| Python Essentials 1 | Cisco | Sep 2026 | [View](https://www.credly.com/badges/a2c5b93f-2171-4b6e-a86f-b6c1da5a8a99/linked_in_profile) |
+| Introduction to Data Science | Cisco | Oct 2025 | [View](https://www.credly.com/badges/ba7bf7de-01f8-41e9-879d-9c11db78411c/linked_in_profile) |
+| Artificial Intelligence Essentials V2 | Coursera | Jun 2025 | [View](https://www.credly.com/badges/48c6b390-7b8c-4726-a725-420722fffacd/linked_in_profile) |
+| Introduction to the Threat Landscape 2.0 | Fortinet | Apr 2025 | [View](https://www.credly.com/badges/7e2d1abd-08c3-4add-9118-e93a8cf0a942/linked_in_profile) |
+| Introduction to Cybersecurity | Cisco | Feb 2025 | [View](https://www.credly.com/badges/5561fed5-a1ef-4fb1-a5f2-cb737eb84b48/linked_in_profile) |
+| Oracle Cloud Infrastructure 2024 Generative AI Certified Professional | Oracle | Jul 2024 (expired Jul 2026) | [View](https://catalog-education.oracle.com/pls/certview/sharebadge?id=AB7C7538963FF587170776236B391ACCFD56C367144755F2AD9172ABBF70AEE1) |
 
 ### ⚙️ &nbsp;GitHub Analytics
 
