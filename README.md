@@ -2,7 +2,7 @@
 
 💡 &nbsp;I like to learn and try new things.\
 🎓 &nbsp;B.Sc. in Systems Engineering.\
-🌱 &nbsp;I am interested in web development and Machine Learning.\
+🌱 &nbsp;I am interested in web development, Data analytics and Machine Learning.\
 ✍️ &nbsp;English and Spanish.
 
 
@@ -19,6 +19,8 @@
 ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)&nbsp;
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)&nbsp;
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)&nbsp;
+![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)&nbsp;
+![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)&nbsp;
 
 ### 🗃 &nbsp;Databases
 
