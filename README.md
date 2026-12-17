@@ -1,10 +1,14 @@
 ### 👨🏻‍💻 &nbsp;About Me
 
+# 👋 Hi, I'm Valentina Beca
+
 💡 &nbsp;I like to learn and try new things.\
 🎓 &nbsp;B.Sc. in Systems Engineering.\
-🌱 &nbsp;I am interested in web development, Data analytics and Machine Learning.\
-✍️ &nbsp;English and Spanish.
-
+🌱 &nbsp;I am interested in web development, Data Analytics and Machine Learning.\
+🔭 &nbsp;Currently learning: [Database Design and Administration at Parquesoft.]\
+🤝 &nbsp;Open to collaborating on projects related to web development and data.\
+✍️ &nbsp;English and Spanish.\
+📫 &nbsp;Reach me at: [valentinabecag@gmail.com]
 
 <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 
