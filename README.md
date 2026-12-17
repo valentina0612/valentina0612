@@ -108,7 +108,7 @@ Chatbot that answers customers' frequently asked questions using semantic matchi
 
 <br clear="right"/>
 
---
+---
 
 ## 🏅 &nbsp;Certifications
 
