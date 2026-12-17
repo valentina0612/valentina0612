@@ -92,7 +92,7 @@
 ---
 ## 📚 &nbsp;Publications
 
-| Publication | Venue | Date | Link |
+| Publication | Publisher | Date | Link |
 |---|---|---|---|
 | 🎓 **AlertGuard: sistema de identificación de comportamientos sospechosos en establecimientos basado en Deep Learning** | Universidad de San Buenaventura - Cali | Nov 24, 2025 | [Read](https://bibliotecadigital.usb.edu.co/entities/publication/125001bd-3b38-457e-8a46-947217b3c7d8) |
 | 📄 **Anomaly Detection System Based on 3D Convolutional Neural Networks and YOLO on Surveillance Videos** | Applied Computer Sciences in Engineering (Springer) | Oct 16, 2025 | [Read](https://link.springer.com/chapter/10.1007/978-3-032-08203-9_27) |
