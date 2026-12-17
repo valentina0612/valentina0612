@@ -90,6 +90,15 @@
 | ☁️ Oracle Cloud Infrastructure 2024 Generative AI Certified Professional | Oracle | Jul 2024 (expired Jul 2026) | [View](https://catalog-education.oracle.com/pls/certview/sharebadge?id=AB7C7538963FF587170776236B391ACCFD56C367144755F2AD9172ABBF70AEE1) |
 
 ---
+## 📚 &nbsp;Publications
+
+| Publication | Venue | Date | Link |
+|---|---|---|---|
+| 🎓 **AlertGuard: sistema de identificación de comportamientos sospechosos en establecimientos basado en Deep Learning** | Universidad de San Buenaventura - Cali | Nov 24, 2025 | [Read](https://bibliotecadigital.usb.edu.co/entities/publication/125001bd-3b38-457e-8a46-947217b3c7d8) |
+| 📄 **Anomaly Detection System Based on 3D Convolutional Neural Networks and YOLO on Surveillance Videos** | Applied Computer Sciences in Engineering (Springer) | Oct 16, 2025 | [Read](https://link.springer.com/chapter/10.1007/978-3-032-08203-9_27) |
+
+---
+
 
 ## ⚙️ &nbsp;GitHub Analytics
 
