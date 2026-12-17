@@ -1,5 +1,7 @@
-<div align="center">
-  
+<div align="center" markdown="1">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=200&section=header&text=Valentina%20Beca&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20Engineer%20%7C%20Data%20%26%20Web%20Development&descAlignY=58&descSize=18" alt="Valentina Beca"/>
+
 <a href="https://github.com/valentina0612">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Hi%2C+I+am+Valentina+%F0%9F%91%8B;B.Sc.+in+Systems+Engineering;Data+Analytics+%26+Machine+Learning+enthusiast;Web+Development+%26+Database+Design" alt="Typing SVG"/>
 </a>
@@ -30,7 +32,7 @@
 
 ## 🛠 &nbsp;Tech Stack
 
-<div align="center">
+<div align="center" markdown="1">
 
 **Languages**
 
@@ -90,6 +92,7 @@
 | ☁️ Oracle Cloud Infrastructure 2024 Generative AI Certified Professional | Oracle | Jul 2024 (expired Jul 2026) | [View](https://catalog-education.oracle.com/pls/certview/sharebadge?id=AB7C7538963FF587170776236B391ACCFD56C367144755F2AD9172ABBF70AEE1) |
 
 ---
+
 ## 📚 &nbsp;Publications
 
 | Publication | Publisher | Date | Link |
@@ -98,7 +101,6 @@
 | 📄 **Anomaly Detection System Based on 3D Convolutional Neural Networks and YOLO on Surveillance Videos** | Applied Computer Sciences in Engineering (Springer) | Oct 16, 2025 | [Read](https://link.springer.com/chapter/10.1007/978-3-032-08203-9_27) |
 
 ---
-
 
 ## ⚙️ &nbsp;GitHub Analytics
 
@@ -129,3 +131,4 @@
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=100&section=footer" width="100%" alt="footer"/>
+
