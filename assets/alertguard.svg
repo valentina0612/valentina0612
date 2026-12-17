@@ -1,0 +1,106 @@
+<svg viewBox="0 0 840 480" width="840" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1b27"/>
+      <stop offset="1" stop-color="#24283b"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="1" stop-color="#bb9af7"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect x="40" y="110" width="480" height="260" rx="10"/>
+    </clipPath>
+    <pattern id="scan" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 8H8" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="840" height="480" rx="24" fill="url(#bg)"/>
+
+  <!-- Title -->
+  <path d="M60 28 L84 36 V58 C84 74 74 84 60 90 C46 84 36 74 36 58 V36 Z" fill="url(#shield)"/>
+  <path d="M48 58 L57 67 L73 49" fill="none" stroke="#1a1b27" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="100" y="62" font-size="40" font-weight="700" fill="#c0caf5">AlertGuard</text>
+  <text x="102" y="90" font-size="18" fill="#9aa5ce">Anomaly detection in surveillance video</text>
+
+  <!-- Video frame -->
+  <rect x="40" y="110" width="480" height="260" rx="10" fill="#0f1018" stroke="#3b4261" stroke-width="2"/>
+  <g clip-path="url(#frameClip)">
+    <rect x="40" y="110" width="480" height="260" fill="url(#scan)"/>
+    <rect x="40" y="320" width="480" height="50" fill="#161722"/>
+
+    <!-- Person 1: covered face -->
+    <circle cx="125" cy="222" r="22" fill="#8a90a8"/>
+    <rect x="103" y="220" width="44" height="16" rx="6" fill="#3b3f55"/>
+    <path d="M80 370 V282 Q80 246 125 246 Q170 246 170 282 V370 Z" fill="#565d7a"/>
+
+    <!-- Person 2: object in hand -->
+    <circle cx="265" cy="222" r="22" fill="#8a90a8"/>
+    <path d="M220 370 V282 Q220 246 265 246 Q310 246 310 282 V370 Z" fill="#565d7a"/>
+    <line x1="303" y1="268" x2="335" y2="298" stroke="#565d7a" stroke-width="14" stroke-linecap="round"/>
+    <rect x="325" y="292" width="34" height="12" rx="3" fill="#2a2d3f"/>
+    <rect x="331" y="300" width="10" height="17" rx="3" fill="#2a2d3f"/>
+
+    <!-- Person 3: leaning posture -->
+    <g transform="rotate(10 450 370)">
+      <circle cx="450" cy="224" r="22" fill="#8a90a8"/>
+      <path d="M405 370 V284 Q405 248 450 248 Q495 248 495 284 V370 Z" fill="#565d7a"/>
+    </g>
+  </g>
+
+  <!-- Frame corner brackets -->
+  <g fill="none" stroke="#7aa2f7" stroke-width="3" stroke-linecap="round">
+    <path d="M52 134 V122 H64"/>
+    <path d="M508 122 H496 M508 122 V134" transform="translate(0 0)"/>
+    <path d="M52 346 V358 H64"/>
+    <path d="M508 346 V358 H496"/>
+  </g>
+
+  <!-- REC + camera info -->
+  <circle cx="76" cy="138" r="5" fill="#f7768e"/>
+  <text x="88" y="143" font-size="14" font-weight="700" fill="#c0caf5">REC</text>
+  <text x="498" y="143" font-size="13" text-anchor="end" fill="#9aa5ce" font-family="Consolas, Menlo, monospace">CAM 01 · 22:41:07</text>
+
+  <!-- Detection boxes -->
+  <rect x="95" y="192" width="60" height="60" rx="3" fill="none" stroke="#e0af68" stroke-width="3"/>
+  <rect x="95" y="168" width="108" height="22" rx="4" fill="#e0af68"/>
+  <text x="102" y="184" font-size="15" font-weight="700" fill="#1a1b27">Covered face</text>
+
+  <rect x="317" y="282" width="50" height="42" rx="3" fill="none" stroke="#f7768e" stroke-width="3"/>
+  <rect x="317" y="258" width="72" height="22" rx="4" fill="#f7768e"/>
+  <text x="324" y="274" font-size="15" font-weight="700" fill="#1a1b27">Weapon</text>
+
+  <rect x="398" y="192" width="104" height="178" rx="3" fill="none" stroke="#bb9af7" stroke-width="3"/>
+  <rect x="398" y="168" width="84" height="22" rx="4" fill="#bb9af7"/>
+  <text x="405" y="184" font-size="15" font-weight="700" fill="#1a1b27">Posture</text>
+
+  <!-- Pipeline -->
+  <path d="M526 146 H544 M538 140 L544 146 L538 152" fill="none" stroke="#7aa2f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="550" y="118" width="250" height="56" rx="12" fill="#24283b" stroke="#7aa2f7" stroke-width="2"/>
+  <text x="675" y="144" font-size="24" font-weight="700" text-anchor="middle" fill="#7aa2f7">YOLO</text>
+  <text x="675" y="163" font-size="14" text-anchor="middle" fill="#9aa5ce">object detection</text>
+
+  <path d="M675 178 V200 M668 194 L675 202 L682 194" fill="none" stroke="#7aa2f7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="550" y="206" width="250" height="56" rx="12" fill="#24283b" stroke="#bb9af7" stroke-width="2"/>
+  <text x="675" y="232" font-size="24" font-weight="700" text-anchor="middle" fill="#bb9af7">3D CNN</text>
+  <text x="675" y="251" font-size="14" text-anchor="middle" fill="#9aa5ce">movement over time</text>
+
+  <path d="M675 266 V288 M668 282 L675 290 L682 282" fill="none" stroke="#bb9af7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="550" y="294" width="250" height="56" rx="12" fill="#f7768e" fill-opacity="0.15" stroke="#f7768e" stroke-width="2"/>
+  <text x="675" y="330" font-size="24" font-weight="700" text-anchor="middle" fill="#f7768e">ALERT</text>
+
+  <!-- Tags -->
+  <g font-size="16" text-anchor="middle" fill="#c0caf5">
+    <rect x="40" y="406" width="150" height="34" rx="17" fill="#24283b" stroke="#3b4261"/>
+    <text x="115" y="428">Deep Learning</text>
+    <rect x="204" y="406" width="164" height="34" rx="17" fill="#24283b" stroke="#3b4261"/>
+    <text x="286" y="428">Computer Vision</text>
+    <rect x="382" y="406" width="190" height="34" rx="17" fill="#24283b" stroke="#3b4261"/>
+    <text x="477" y="428">Anomaly Detection</text>
+  </g>
+</svg>

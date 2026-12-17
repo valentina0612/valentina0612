@@ -76,6 +76,39 @@
 </div>
 
 ---
+## 🚀 &nbsp;Projects
+
+### 🛡️ &nbsp;AlertGuard
+
+<img src="assets/alertguard.svg" alt="AlertGuard" align="right" width="320"/>
+
+Anomaly detection in videos that combines YOLO and 3D Convolutional Neural Networks. The project is split into three repositories: the models, the web frontend and the backend.
+
+🔗 [Models](https://github.com/valentina0612/AlertGuard) · [Frontend](https://github.com/valentina0612/AlertGuard-Angular) · [Backend](https://github.com/valentina0612/AlertGuard-Backend)
+
+<br clear="right"/>
+
+### ✈️ &nbsp;Airline Project
+
+<img src="assets/airline-project.svg" alt="Airline Project" align="left" width="320"/>
+
+&nbsp;&nbsp;Simulation of an airline website. Administrators can create new flights, and customers can browse and book them. Built with Java and Spring Boot on the backend and Angular on the frontend.
+
+&nbsp;&nbsp;🔗 [Backend](https://github.com/valentina0612/ProyectoAerolinea/tree/develop) · [Frontend](https://github.com/Vivixing/frontaero)
+
+<br clear="left"/>
+
+### 💬 &nbsp;WhatsApp Chatbot
+
+<img src="assets/whatsapp-chatbot.svg" alt="WhatsApp Chatbot" align="right" width="320"/>
+
+Chatbot that answers customers' frequently asked questions using semantic matching. Unknown questions are logged for future improvements, and replies can include text or images depending on the context, such as product photos. It connects directly with users through `whatsapp-web.js`.
+
+🔗 [Repository](https://github.com/valentina0612/Chatbot)
+
+<br clear="right"/>
+
+--
 
 ## 🏅 &nbsp;Certifications
 
